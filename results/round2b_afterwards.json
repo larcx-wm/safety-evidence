@@ -1,0 +1,15 @@
+{
+ "average gap of 2,000 shuffles within task and program": 0.14129984530075707,
+ "share of them at least as large as the real one": 0.3735,
+ "trusting only the program with the best real record on the other tasks": {
+  "accepted": 189,
+  "wrong inside": 0.12169312169312174,
+  "wrong outside": 0.41314553990610325,
+  "gap": [
+   0.30931829615516965,
+   0.005541437516821679,
+   0.6130951547935176,
+   7
+  ]
+ }
+}

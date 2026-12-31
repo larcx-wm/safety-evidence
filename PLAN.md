@@ -166,4 +166,9 @@ Four AI agents looked for loopholes and a fifth tried to prove them wrong. All o
 
 ## Changes after this was frozen
 
-None yet. Each one is logged with the time and the reason. A run that dies before it saves a result is repeated with the same code and the same cases, and logged.
+Each one is logged with the time and the reason. A run that dies before it saves a result is repeated with the same code and the same cases, and logged. None died.
+
+No pass mark, rule, model or test case changed, and each set was opened once.
+
+- **31 December 2026, 12:44 and 13:17 UTC, after all results were known:** `code/charts.py`. Numbers with one decimal, more room for labels, and a line on the real-robot chart that says "too weak to say". A fourth chart was added: the rule against two ways without a world model. The pictures moved to `results/charts/`.
+- **13:14 UTC, after all results were known:** `code/afterwards.py` was added, because the independent check raised questions the plan had not asked. It works out what each condition of the rule adds, how the rivals do with the same help, the weak spots, the faults, and ten other random draws of the imagined runs. RESULTS.md marks these numbers with "afterwards". None is a mark.
