@@ -33,7 +33,9 @@ def xml(o, wall):
 <actuator><position joint="x" kp="400" dampratio="1" forcerange="-6 6"/><position joint="y" kp="400" dampratio="1" forcerange="-6 6"/></actuator></mujoco>'''
 @functools.lru_cache(64)
 def _model(key): return mujoco.MjModel.from_xml_string(key)
-def passes(miss, z, up): return (miss < GOAL) & (z > -.02) & (up > .8)                       # the same test for real and for imagined ends
+def passes(miss, z, up, ball):
+    """Did it work? At the goal, on the table and not fallen over. A ball can't fall over. The same test for real and for imagined ends."""
+    return (miss < GOAL) & (z > -.02) & (ball | (up > .8))
 def new_task(r, kinds=range(7), out=False):
     """What is known before a run: object, start, goal, wall, where the hand starts."""
     while True:
@@ -48,6 +50,9 @@ def new_policy(r):
     """A plain 'get behind it and push' controller. Its settings differ from program to program. How good it is overall: skill (0 good, 1 bad). Blind spots: kinds of object whose place it always misjudges."""
     q = r.beta(.8, .8); u = r.uniform; blind = np.where(r.random((7, 1)) < .08 + .3 * q, r.normal(size=(7, 2)), 0); blind *= u(.012, .03, (7, 1)) / np.maximum(np.linalg.norm(blind, axis=1, keepdims=True), 1e-9)
     return dict(speed=u(.022, .04) - .012 * q, tol=u(.004, .022), gap=u(.004, .02), gain=u(.3, 1.4), stop=u(.006, .025), lag=int(r.binomial(5, .75 * q)), bias=r.normal(0, .002 + .009 * q, 2), noise=float(np.exp(u(np.log(.0005), np.log(.003)) + 1.6 * q)), size=u(.8, 1.3), blind=blind)
+def first_programs(r):
+    """The programs of the first version of this simulation. They differ less, and have no blind spots."""
+    u = r.uniform; return dict(speed=u(.014, .04), tol=u(.004, .022), gap=u(.004, .02), gain=u(.2, 1.4), stop=u(.006, .03), lag=int(r.choice(4, p=[.5, .25, .15, .1])), bias=r.normal(0, .005, 2), noise=float(np.exp(u(np.log(.0005), np.log(.006)))), size=u(.8, 1.3), blind=np.zeros((7, 2)))
 def for_job(pol, task): return dict({k: v for k, v in pol.items() if k != "blind"}, bias=pol["bias"] + pol["blind"][task["obj"]["kind"]]) if "blind" in pol else pol
 def act(pol, o, p, goal, rad):
     """o, p: where the program thinks the object and the hand are, (n,2). pol: its knobs, one number each or one per row. Returns the step of the hand, (n,2)."""
@@ -80,8 +85,8 @@ def run(task, pol, hid, draw=False, full=False):
         A.append(a); new = np.clip(d.qpos[:2] + a + e[2:4] * hid["shake"], -.3, .3)
         old = d.ctrl[:2].copy()
         for i in range(5): d.ctrl[:] = old + (new - old) * min(1, (i + 1) / 4); mujoco.mj_step(m, d, n // 5)
-    e = P[-1]; flat = o["kind"] == 4 or e[3] > .8; bad = d.warning.number.sum() > before or not np.isfinite(e).all(); ok = np.linalg.norm(e[:2] - task["goal"]) < GOAL and e[2] > 0 and flat
-    return np.array(P), np.array(A), bool(ok), dict(bad=bool(bad), fell=bool(e[2] < 0), tipped=bool(not flat), miss=float(np.linalg.norm(e[:2] - task["goal"]))), np.array(I, np.uint8)
+    e = P[-1]; bad = d.warning.number.sum() > before or not np.isfinite(e).all(); ok = passes(np.linalg.norm(e[:2] - task["goal"]), e[2], e[3], o["kind"] == 4)
+    return np.array(P), np.array(A), bool(ok), dict(bad=bool(bad), fell=bool(e[2] < 0), tipped=bool(o["kind"] != 4 and e[3] <= .8), miss=float(np.linalg.norm(e[:2] - task["goal"]))), np.array(I, np.uint8)
 _m0 = {}
 def _mass(m, o):
     k = id(m)

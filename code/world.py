@@ -38,7 +38,9 @@ def eye(seed, n=int(os.environ.get("N1", 3000)), B=48, K=10):
             for old, new in zip(t.parameters(), e.parameters()): old.lerp_(new, 1 - m)
         if it % 250 == 0 or it == n - 1: print(it, f"pred {l.item() / K:.4f} var {v.item():.3f} cov {c.item():.3f} labels {lab.item():.3f} {time.time() - T0:.0f}s", flush=True)
     torch.save(t.state_dict(), f"{RUN}/eye_s{seed}.pt"); probe(seed, t)
-def target(D): p = D["pose"]; return np.concatenate([p[:, :2] / P_, np.clip(p[:, 2:3], -.05, .1) / .05, p[:, 3:4]], 1).astype(np.float32)       # what the read-out must say: where the object is, its height, does it stand
+def target(D):
+    """What the read-out must say: where the object is, its height, does it stand. A ball always counts as standing: when it rolls, nobody can see how it is turned."""
+    p = D["pose"]; ball = np.repeat(D["task"][:, 0] == 4, np.diff(D["off"]))[:, None]; return np.concatenate([p[:, :2] / P_, np.clip(p[:, 2:3], -.05, .1) / .05, np.where(ball, 1, p[:, 3:4])], 1).astype(np.float32)
 def labels(D):
     """What the recordings also tell: where the object is, its height, does it stand, its size, the wall (there or not, place, half length), its kind."""
     t = np.repeat(D["task"], np.diff(D["off"]), 0); there = (t[:, 7:8] > 0).astype(np.float32); return torch.tensor(np.concatenate([target(D), t[:, 1:3] / .03, there, t[:, 4:6] / P_ * there, t[:, 7:8] / .05], 1)).float(), torch.tensor(t[:, 0]).long()

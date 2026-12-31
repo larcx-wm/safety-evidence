@@ -1,17 +1,17 @@
 # When can you trust a world model's "pass"?
 
-A service that builds the proof file showing when tests run inside a world model can be trusted in a safety case, with proof the tests were really run.
+Before a test, write down in plain words which "passes" of a world model you will believe, and promise how many of them are wrong at most. Then check if the promise holds on robot programs nobody has seen. A safety case would need exactly that.
 
 | | |
 |---|---|
-| Status | Plan drafted |
-| Has anyone done it? | Nearly |
+| Status | Plan frozen on 31 December 2026. The tests are running |
+| Has anyone done it? | Nearly. Others measured how often world models are wrong. We found nobody who locks a trust rule first and then tests it |
 | Score after checking | 2 out of 5 |
-| How it could be tested | Small simulated test on the MacBook (first guess) |
+| How it is tested | In simulation on a cloud machine, plus 419 real robot trials that others published |
 
-- [PLAN.md](PLAN.md): the idea and the test
+- [PLAN.md](PLAN.md): the question, the pass marks and how the plan came about
 - [EVIDENCE.md](EVIDENCE.md): who is already close, with sources
-- [RESULTS.md](RESULTS.md): empty until something is run
+- [RESULTS.md](RESULTS.md): empty until the tests are done
 - `code/` and `results/`
 
-Idea 002 of 124 in [larcx-wm](https://github.com/larcx-wm). The research was done by AI agents on 28 December 2026, so check a source before you quote it. Nothing has been run yet.
+Idea 002 of 124 in [larcx-wm](https://github.com/larcx-wm). The research was done by AI agents on 28 and 31 December 2026, so check a source before you quote it.
