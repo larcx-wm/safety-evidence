@@ -1,0 +1,6 @@
+mujoco==4.2.0
+numpy
+scipy
+scikit-learn
+torch
+matplotlib
