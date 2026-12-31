@@ -1,0 +1,58 @@
+{
+ "verdict": "mixed",
+ "because": [
+  "the promise is unclear on the set 'outside'",
+  "the promise is unclear on the set 'tuned'",
+  "the promise is broken on the set 'broken'"
+ ],
+ "only_in_simulation": true,
+ "promise": {
+  "test": "kept",
+  "outside": "unclear",
+  "tuned": "unclear",
+  "broken": "broken"
+ },
+ "clearly_better_without_a_world_model": [
+  "job_settings",
+  "simulator"
+ ],
+ "real": "too weak to say",
+ "marks": {
+  "test": {
+   "1 real": true,
+   "2 kept": true,
+   "3 not empty": true,
+   "4 trust every pass": true,
+   "4 the simplest fix": true,
+   "4 a few real trials": true,
+   "4 the job alone": true
+  },
+  "outside": {
+   "1 real": true,
+   "2 kept": false,
+   "3 not empty": true,
+   "4 trust every pass": true,
+   "4 the simplest fix": true,
+   "4 a few real trials": true,
+   "4 the job alone": true
+  },
+  "tuned": {
+   "1 real": true,
+   "2 kept": false,
+   "3 not empty": true,
+   "4 trust every pass": true,
+   "4 the simplest fix": true,
+   "4 a few real trials": true,
+   "4 the job alone": false
+  },
+  "broken": {
+   "1 real": true,
+   "2 kept": false,
+   "3 not empty": true,
+   "4 trust every pass": true,
+   "4 the simplest fix": false,
+   "4 a few real trials": false,
+   "4 the job alone": true
+  }
+ }
+}
