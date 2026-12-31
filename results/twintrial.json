@@ -1,0 +1,233 @@
+{
+ "passes": 402,
+ "wrong among all passes": 0.27611940298507465,
+ "accepted": 158,
+ "wrong inside": 0.20253164556962025,
+ "wrong outside": 0.3237704918032787,
+ "gap within tasks, low, high, tasks": [
+  0.1637342178610891,
+  -0.07564927409669342,
+  0.40311770981887163,
+  3
+ ],
+ "state": "too weak to say",
+ "rules": {
+  "T1": [
+   [
+    [
+     "quality",
+     "min",
+     2
+    ],
+    [
+     "share",
+     "min",
+     0.5
+    ]
+   ],
+   0.15172413793103448
+  ],
+  "T2": [
+   [
+    [
+     "quality",
+     "min",
+     2
+    ],
+    [
+     "share",
+     "min",
+     0.5
+    ]
+   ],
+   0.16417910447761194
+  ],
+  "T3": [
+   [
+    [
+     "share",
+     "min",
+     0.5
+    ]
+   ],
+   0.21348314606741572
+  ],
+  "T4": [
+   [
+    [
+     "quality",
+     "min",
+     2
+    ],
+    [
+     "share",
+     "min",
+     0.5
+    ]
+   ],
+   0.15172413793103448
+  ],
+  "T5": [
+   [
+    [
+     "quality",
+     "min",
+     2
+    ],
+    [
+     "share",
+     "min",
+     0.5
+    ]
+   ],
+   0.15172413793103448
+  ],
+  "T6": [
+   [
+    [
+     "quality",
+     "min",
+     2
+    ],
+    [
+     "share",
+     "min",
+     0.5
+    ]
+   ],
+   0.15172413793103448
+  ],
+  "T7": [
+   [
+    [
+     "score",
+     "min",
+     0.94
+    ],
+    [
+     "validity",
+     "min",
+     3
+    ]
+   ],
+   0.13043478260869565
+  ]
+ },
+ "by task": {
+  "T1": {
+   "passes": 45,
+   "accepted": 0,
+   "inside": null,
+   "outside": 0.6
+  },
+  "T2": {
+   "passes": 30,
+   "accepted": 11,
+   "inside": 0.0,
+   "outside": 0.5263157894736842
+  },
+  "T3": {
+   "passes": 135,
+   "accepted": 64,
+   "inside": 0.078125,
+   "outside": 0.19718309859154928
+  },
+  "T4": {
+   "passes": 7,
+   "accepted": 0,
+   "inside": null,
+   "outside": 0.0
+  },
+  "T5": {
+   "passes": 46,
+   "accepted": 0,
+   "inside": null,
+   "outside": 0.06521739130434782
+  },
+  "T6": {
+   "passes": 14,
+   "accepted": 0,
+   "inside": null,
+   "outside": 0.42857142857142855
+  },
+  "T7": {
+   "passes": 125,
+   "accepted": 83,
+   "inside": 0.3253012048192771,
+   "outside": 0.4523809523809524
+  }
+ },
+ "by model": {
+  "ctrl-world": {
+   "accepted": 43,
+   "inside": 0.20930232558139536,
+   "outside": 0.4225352112676056
+  },
+  "ego-100k": {
+   "accepted": 37,
+   "inside": 0.2702702702702703,
+   "outside": 0.25
+  },
+  "ego-20k": {
+   "accepted": 37,
+   "inside": 0.10810810810810811,
+   "outside": 0.3157894736842105
+  },
+  "ego-20k-real-rollouts": {
+   "accepted": 31,
+   "inside": 0.25806451612903225,
+   "outside": 0.3
+  },
+  "wan-init": {
+   "accepted": 10,
+   "inside": 0.1,
+   "outside": 0.28888888888888886
+  }
+ },
+ "by program": {
+  "pi0": {
+   "accepted": 10,
+   "inside": 0.8,
+   "outside": 0.391304347826087
+  },
+  "pi05": {
+   "accepted": 105,
+   "inside": 0.08571428571428572,
+   "outside": 0.16666666666666666
+  },
+  "pi0fast": {
+   "accepted": 43,
+   "inside": 0.3488372093023256,
+   "outside": 0.4175824175824176
+  }
+ },
+ "rule by hand": {
+  "accepted": 115,
+  "inside": 0.25217391304347825,
+  "outside": 0.2857142857142857,
+  "gap": [
+   0.03564647814766108,
+   -0.12609329561556898,
+   0.19738625191089115,
+   5
+  ]
+ },
+ "if success after 30 seconds counts too": {
+  "inside": 0.12025316455696203,
+  "outside": 0.23770491803278687,
+  "gap": [
+   0.09829199362551869,
+   -0.08618482891337259,
+   0.28276881616440996,
+   3
+  ]
+ },
+ "share of shuffles within task and program with a gap at least as large": 0.3445,
+ "same number, other ways": {
+  "models that agree": 0.23136427566807313,
+  "share of imagined runs that pass": 0.15664556962025317,
+  "the judge's own score": 0.19125791139240506,
+  "the program's real record on the other tasks": 0.14556962025316456,
+  "5 real trials of the same program and task (never the trial itself)": 0.1251782309514185
+ }
+}
