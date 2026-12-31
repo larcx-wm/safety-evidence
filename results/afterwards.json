@@ -308,7 +308,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.061613877614339195,
+     0.04619326632289901,
+     0.07928818837274171
+    ],
+    "kept": true
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 1149,
+     "of_the_passes": 0.7228826151560178,
+     "wrong": [
+      0.10504786899755891,
+      0.0884522171035316,
+      0.12262217673172103
+     ],
+     "kept": false
+    },
     "all 12 of its runs pass": {
      "cases": 772,
      "of_the_passes": 0.5222882615156018,
@@ -373,6 +391,12 @@
       0.0718415390511562
      ]
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 64,
+    "middle number of accepted passes": 8.0,
+    "more than 10% wrong": 0.140625,
+    "the same if the mistakes are dealt out at random": 0.24786458333333333
    }
   },
   "2": {
@@ -682,7 +706,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.0533026126306361,
+     0.03949207831525441,
+     0.06914064023975525
+    ],
+    "kept": true
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 1149,
+     "of_the_passes": 0.7318894697535474,
+     "wrong": [
+      0.10504786899755891,
+      0.0884522171035316,
+      0.12262217673172103
+     ],
+     "kept": false
+    },
     "all 12 of its runs pass": {
      "cases": 772,
      "of_the_passes": 0.5294996265870052,
@@ -747,6 +789,12 @@
       0.0643635154265889
      ]
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 58,
+    "middle number of accepted passes": 8.0,
+    "more than 10% wrong": 0.10344827586206896,
+    "the same if the mistakes are dealt out at random": 0.22977011494252872
    }
   },
   "3": {
@@ -1046,7 +1094,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.03624338742076194,
+     0.025407068340282578,
+     0.04898590519480546
+    ],
+    "kept": true
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 1149,
+     "of_the_passes": 0.7287753568745304,
+     "wrong": [
+      0.10504786899755891,
+      0.0884522171035316,
+      0.12262217673172103
+     ],
+     "kept": false
+    },
     "all 12 of its runs pass": {
      "cases": 772,
      "of_the_passes": 0.5229151014274981,
@@ -1111,6 +1177,12 @@
       0.04851345316104555
      ]
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 53,
+    "middle number of accepted passes": 7.0,
+    "more than 10% wrong": 0.09433962264150944,
+    "the same if the mistakes are dealt out at random": 0.2193081761006289
    }
   }
  },
@@ -1422,7 +1494,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.09171348408366857,
+     0.07081195156111345,
+     0.11544000274902044
+    ],
+    "kept": true
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 715,
+     "of_the_passes": 0.6962785114045619,
+     "wrong": [
+      0.16363636513690014,
+      0.1420250096478912,
+      0.18903793710294706
+     ],
+     "kept": false
+    },
     "all 12 of its runs pass": {
      "cases": 394,
      "of_the_passes": 0.42136854741896757,
@@ -1443,6 +1533,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 31,
+    "middle number of accepted passes": 8.0,
+    "more than 10% wrong": 0.3548387096774194,
+    "the same if the mistakes are dealt out at random": 0.5138709677419354
    }
   },
   "2": {
@@ -1752,7 +1848,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.1213709694403474,
+     0.09171135856191177,
+     0.1568321812674903
+    ],
+    "kept": false
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 715,
+     "of_the_passes": 0.6850763807285546,
+     "wrong": [
+      0.16363636513690014,
+      0.1420250096478912,
+      0.18903793710294706
+     ],
+     "kept": false
+    },
     "all 12 of its runs pass": {
      "cases": 394,
      "of_the_passes": 0.41245593419506466,
@@ -1773,6 +1887,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 36,
+    "middle number of accepted passes": 7.0,
+    "more than 10% wrong": 0.4444444444444444,
+    "the same if the mistakes are dealt out at random": 0.6062037037037037
    }
   },
   "3": {
@@ -2072,7 +2192,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.0883561660573907,
+     0.06533541114415668,
+     0.1154852035385904
+    ],
+    "kept": true
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 715,
+     "of_the_passes": 0.7047146401985112,
+     "wrong": [
+      0.16363636513690014,
+      0.1420250096478912,
+      0.18903793710294706
+     ],
+     "kept": false
+    },
     "all 12 of its runs pass": {
      "cases": 394,
      "of_the_passes": 0.4292803970223325,
@@ -2093,6 +2231,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 26,
+    "middle number of accepted passes": 7.0,
+    "more than 10% wrong": 0.2692307692307692,
+    "the same if the mistakes are dealt out at random": 0.5126923076923078
    }
   }
  },
@@ -2404,7 +2548,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.058543418468881385,
+     0.041511874503640175,
+     0.07897200212297614
+    ],
+    "kept": true
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 531,
+     "of_the_passes": 0.7138849929873773,
+     "wrong": [
+      0.09764595242767908,
+      0.07642546676156202,
+      0.12063655190215708
+     ],
+     "kept": true
+    },
     "all 12 of its runs pass": {
      "cases": 346,
      "of_the_passes": 0.47545582047685836,
@@ -2425,6 +2587,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 34,
+    "middle number of accepted passes": 9.0,
+    "more than 10% wrong": 0.4411764705882353,
+    "the same if the mistakes are dealt out at random": 0.4352941176470587
    }
   },
   "2": {
@@ -2734,7 +2902,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.07514368031901875,
+     0.05367458861839001,
+     0.1010062903781713
+    ],
+    "kept": true
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 486,
+     "of_the_passes": 0.6769005847953217,
+     "wrong": [
+      0.11625514562728474,
+      0.09418350012081245,
+      0.1392189439103868
+     ],
+     "kept": false
+    },
     "all 12 of its runs pass": {
      "cases": 317,
      "of_the_passes": 0.4546783625730994,
@@ -2755,6 +2941,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 34,
+    "middle number of accepted passes": 9.5,
+    "more than 10% wrong": 0.6470588235294118,
+    "the same if the mistakes are dealt out at random": 0.6199019607843138
    }
   },
   "3": {
@@ -3054,7 +3246,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.06151079316791013,
+     0.03999920641760917,
+     0.0877398572305321
+    ],
+    "kept": true
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 470,
+     "of_the_passes": 0.6911076443057722,
+     "wrong": [
+      0.10085106530088059,
+      0.07998003297244458,
+      0.1254760993043242
+     ],
+     "kept": false
+    },
     "all 12 of its runs pass": {
      "cases": 307,
      "of_the_passes": 0.47269890795631825,
@@ -3075,6 +3285,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 23,
+    "middle number of accepted passes": 8.0,
+    "more than 10% wrong": 0.43478260869565216,
+    "the same if the mistakes are dealt out at random": 0.45695652173913043
    }
   }
  },
@@ -3386,7 +3602,25 @@
      "kept": false
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.17035176136984898,
+     0.12058823783143995,
+     0.23324331798546044
+    ],
+    "kept": false
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 353,
+     "of_the_passes": 0.6,
+     "wrong": [
+      0.18243626224420564,
+      0.15321093298464145,
+      0.2183676520580058
+     ],
+     "kept": false
+    },
     "all 12 of its runs pass": {
      "cases": 151,
      "of_the_passes": 0.3010752688172043,
@@ -3407,6 +3641,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 16,
+    "middle number of accepted passes": 8.0,
+    "more than 10% wrong": 0.625,
+    "the same if the mistakes are dealt out at random": 0.8460416666666667
    },
    "by fault": {
     "camera off": {
@@ -3754,7 +3994,25 @@
      "kept": false
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.1875000031044086,
+     0.1321754532241646,
+     0.2527627440634855
+    ],
+    "kept": false
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 353,
+     "of_the_passes": 0.5972850678733032,
+     "wrong": [
+      0.18243626224420564,
+      0.15321093298464145,
+      0.2183676520580058
+     ],
+     "kept": false
+    },
     "all 12 of its runs pass": {
      "cases": 151,
      "of_the_passes": 0.3054298642533937,
@@ -3775,6 +4033,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 18,
+    "middle number of accepted passes": 6.5,
+    "more than 10% wrong": 0.7222222222222222,
+    "the same if the mistakes are dealt out at random": 0.8679629629629628
    },
    "by fault": {
     "camera off": {
@@ -4112,7 +4376,25 @@
      "kept": false
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.1543478284563337,
+     0.10683412587804936,
+     0.21953183305219257
+    ],
+    "kept": false
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 353,
+     "of_the_passes": 0.6004415011037527,
+     "wrong": [
+      0.18243626224420564,
+      0.15321093298464145,
+      0.2183676520580058
+     ],
+     "kept": false
+    },
     "all 12 of its runs pass": {
      "cases": 151,
      "of_the_passes": 0.2958057395143488,
@@ -4133,6 +4415,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 11,
+    "middle number of accepted passes": 8.0,
+    "more than 10% wrong": 0.6363636363636364,
+    "the same if the mistakes are dealt out at random": 0.7606060606060607
    },
    "by fault": {
     "camera off": {
@@ -4482,7 +4770,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.04799703364909933,
+     0.03672063176794068,
+     0.060279807374658594
+    ],
+    "kept": true
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 1166,
+     "of_the_passes": 0.7927018633540373,
+     "wrong": [
+      0.07662950417803246,
+      0.06402711294547178,
+      0.0900593453937088
+     ],
+     "kept": true
+    },
     "all 12 of its runs pass": {
      "cases": 824,
      "of_the_passes": 0.5822981366459627,
@@ -4503,6 +4809,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 70,
+    "middle number of accepted passes": 8.5,
+    "more than 10% wrong": 0.18571428571428572,
+    "the same if the mistakes are dealt out at random": 0.23285714285714282
    }
   },
   "2": {
@@ -4812,7 +5124,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.03704819397394916,
+     0.02748974629675648,
+     0.04786609778914015
+    ],
+    "kept": true
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 1166,
+     "of_the_passes": 0.7852193995381063,
+     "wrong": [
+      0.07662950417803246,
+      0.06402711294547178,
+      0.0900593453937088
+     ],
+     "kept": true
+    },
     "all 12 of its runs pass": {
      "cases": 824,
      "of_the_passes": 0.5812163202463433,
@@ -4833,6 +5163,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 69,
+    "middle number of accepted passes": 9.0,
+    "more than 10% wrong": 0.2753623188405797,
+    "the same if the mistakes are dealt out at random": 0.2528985507246377
    }
   },
   "3": {
@@ -5132,7 +5468,25 @@
      "kept": true
     }
    },
+   "the black box, share wrong with its own interval": {
+    "wrong": [
+     0.034029039194276675,
+     0.025649870273754764,
+     0.04299266076759477
+    ],
+    "kept": true
+   },
    "the ordinary simulator as a rule": {
+    "more than half of its runs pass": {
+     "cases": 1166,
+     "of_the_passes": 0.7799847211611918,
+     "wrong": [
+      0.07662950417803246,
+      0.06402711294547178,
+      0.0900593453937088
+     ],
+     "kept": true
+    },
     "all 12 of its runs pass": {
      "cases": 824,
      "of_the_passes": 0.5714285714285714,
@@ -5153,6 +5507,12 @@
      ],
      "kept": true
     }
+   },
+   "single programs": {
+    "programs with 5 or more accepted passes": 64,
+    "middle number of accepted passes": 7.0,
+    "more than 10% wrong": 0.28125,
+    "the same if the mistakes are dealt out at random": 0.2571875
    }
   }
  },
@@ -5324,21 +5684,57 @@
    0.08101794587869497
   ]
  },
- "does the model warn? chance that an accepted case with a faulty program looks worse than one from round 1 (0.5 is a coin toss)": {
-  "unusual": {
-   "1": 0.5110166072845459,
-   "2": 0.4910954236984253,
-   "3": 0.4614676833152771
+ "does the model warn? chance that an accepted case of a harder set looks worse than one from round 1 (0.5 is a coin toss)": {
+  "outside": {
+   "unusual": {
+    "1": 0.5006058812141418,
+    "2": 0.5138620734214783,
+    "3": 0.4896656274795532
+   },
+   "apart": {
+    "1": 0.4899460971355438,
+    "2": 0.48764926195144653,
+    "3": 0.4924440085887909
+   },
+   "spread": {
+    "1": 0.5276873707771301,
+    "2": 0.5259237289428711,
+    "3": 0.5070909261703491
+   }
   },
-  "apart": {
-   "1": 0.5029521584510803,
-   "2": 0.4940076172351837,
-   "3": 0.49980831146240234
+  "tuned": {
+   "unusual": {
+    "1": 0.5043537616729736,
+    "2": 0.47410261631011963,
+    "3": 0.4679240882396698
+   },
+   "apart": {
+    "1": 0.46407341957092285,
+    "2": 0.4196329116821289,
+    "3": 0.4297958314418793
+   },
+   "spread": {
+    "1": 0.48934265971183777,
+    "2": 0.45671558380126953,
+    "3": 0.41668885946273804
+   }
   },
-  "spread": {
-   "1": 0.5720987915992737,
-   "2": 0.5504992604255676,
-   "3": 0.5199645161628723
+  "broken": {
+   "unusual": {
+    "1": 0.5110166072845459,
+    "2": 0.4910954236984253,
+    "3": 0.4614676833152771
+   },
+   "apart": {
+    "1": 0.5029521584510803,
+    "2": 0.4940076172351837,
+    "3": 0.49980831146240234
+   },
+   "spread": {
+    "1": 0.5720987915992737,
+    "2": 0.5504992604255676,
+    "3": 0.5199645161628723
+   }
   }
  }
 }

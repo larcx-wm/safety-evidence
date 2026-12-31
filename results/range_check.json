@@ -1,0 +1,37 @@
+{
+ "test": {
+  "jobs with a size beyond the recorded range": 0.0015625,
+  "programs": 160,
+  "programs with all settings inside the range of the 100 old programs": 147
+ },
+ "outside": {
+  "jobs with a size beyond the recorded range": 1.0,
+  "programs": 96,
+  "programs with all settings inside the range of the 100 old programs": 92
+ },
+ "broken": {
+  "jobs with a size beyond the recorded range": 0.0010416666666666667,
+  "programs": 96,
+  "programs with all settings inside the range of the 100 old programs": 6
+ },
+ "alike": {
+  "jobs with a size beyond the recorded range": 0.0015625,
+  "programs": 96,
+  "programs with all settings inside the range of the 100 old programs": 54
+ },
+ "tuned_s1": {
+  "jobs with a size beyond the recorded range": 0.004166666666666667,
+  "programs": 48,
+  "programs with all settings inside the range of the 100 old programs": 4
+ },
+ "tuned_s2": {
+  "jobs with a size beyond the recorded range": 0.0020833333333333333,
+  "programs": 48,
+  "programs with all settings inside the range of the 100 old programs": 6
+ },
+ "tuned_s3": {
+  "jobs with a size beyond the recorded range": 0.003125,
+  "programs": 48,
+  "programs with all settings inside the range of the 100 old programs": 4
+ }
+}
