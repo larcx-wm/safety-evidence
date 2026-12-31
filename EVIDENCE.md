@@ -1,5 +1,42 @@
 # What was found: When can you trust a world model's "pass"?
 
+## Update, 31 December 2026: searched again before the test
+
+Five AI agents searched and a sixth tried to prove them wrong. arxiv.org could not be opened from here, so several papers were read as text copies on huggingface.co, and some only as search summaries. Those are marked.
+
+**Has anyone done it? Nearly, and closer than on 28 December.** Nobody was found who writes a trust rule for a world model's verdicts, locks it, and checks it on unseen pairs of real and imagined runs. That is weak proof that nobody has. The gap is narrow.
+
+| Work | What it did | What it leaves open |
+|---|---|---|
+| [TwinTrial, "Correlation Is Not Agreement"](https://huggingface.co/papers/2612.26425.md), December 2026 | 419 real robot trials, each paired with verdicts from five world models. Closed-loop verdicts match reality 48 to 52% of the time, while two real trials of the same case match 71% of the time. A trust score fitted on other tasks helps a little for some models. **The data is open:** [TwinTrial-Franka419](https://huggingface.co/datasets/Robbyant-Research/TwinTrial-Franka419), CC BY 4.0 | A rule written down in advance, how often a *pass* is right, a comparison with a few real trials, a locked test |
+| [Validate the Dream](https://huggingface.co/papers/2607.07196.md), July 2026 | Its top level is almost this idea: inside declared conditions, show that imagined outcomes match real ones | The authors did not do that level |
+| [WorldSimProbe](https://huggingface.co/papers/2608.09298.md), August 2026 | Accuracy is local: good for usual motions, poor for contact and unusual motions | The truth is a simulator, and it has no pass or fail rule |
+| [WALL-SS](https://huggingface.co/papers/2608.26239.md), August 2026 | 600 matched pairs. 45 of 332 real failures looked like successes, mostly at contact and insertion | The weak spots were found afterwards, by the maker |
+| [SC3-Eval](https://huggingface.co/papers/2606.18610.md), June 2026 | Stops an imagined run when it drifts from the commanded motion | Only reports how well robot programs are ranked |
+| [GE-Sim 2.0](https://huggingface.co/papers/2605.27491.md), May 2026 | 120 real runs, closed loop. 44 of 57 passes of its best version were right | No table of single runs is public |
+| [Calibrated for Which Policy?](https://arxiv.org/pdf/2610.35877), October 2026 (search summary only) | A 90% promise covered only about 55% when the robot program changed | It is about predicted states, not pass or fail |
+| [HALT](https://neurips.cc/virtual/2026/166141), 2026 (search summary only) | Says for how many steps a world model can be trusted, with a guarantee | It guarantees prediction error in simulation, not that a pass means a real pass |
+
+**Rivals that turned out to be strong**
+- **The robot program's own real record.** In TwinTrial it predicts 74% of single outcomes on other tasks, and so does one real trial of the same case. The world models match reality 48 to 52% of the time.
+- **Splitting the error by verdict.** A pass is right far more often than a fail.
+- **Correcting an average with a few real trials** ([SureSim](https://arxiv.org/abs/2510.04354), and [prediction-powered inference](https://github.com/aangelopoulos/ppi_py)) is weak when the model tracks reality badly. It gives an average, not which verdicts to trust.
+
+**Corrections to what stands below**
+- GigaWorld-1's "324,000 rollouts" are short pieces, 20 to 30 per full run. Its paired outcomes are not public.
+- WorldOracle's data is public, but it holds no world model outcomes, and only 12 runs by a robot program with a known result.
+- So the draft plan's two data sets can't be used. TwinTrial can.
+
+**Traps in TwinTrial** (found by the sixth agent)
+- Only 7 tasks, 3 robot programs and one lab. Half of 7 tasks is too few for an honest interval.
+- Its open-loop verdicts replay the motion measured in the real run. They can't exist before the real run, so only the closed-loop verdicts count here.
+- The verdict comes from the world model plus an AI judge that watches the imagined video. A rule tested there covers both together.
+- Its totals are published. Agents working here saw the totals per model and the real success rates, but no split of the errors by condition.
+
+---
+
+*Below: the first search, 28 December 2026, unchanged.*
+
 From the sweep on 28 December 2026. AI agents did the searching and judging, and nobody was interviewed. Only a few of these sources were reopened by hand, so check one before you quote it.
 
 **Verdict:** Research question, not a business, 2 out of 5. How sure: medium.
