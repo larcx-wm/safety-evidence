@@ -1,0 +1,1282 @@
+{
+ "1": {
+  "rule": [
+   [
+    "miss",
+    "max",
+    20
+   ],
+   [
+    "wall",
+    "max",
+    0
+   ],
+   [
+    "kind",
+    "not",
+    [
+     4
+    ]
+   ]
+  ],
+  "in_words": "trust a pass if the middle one of the 12 imagined runs (the median) ends at most 20 mm from the goal, and there is no wall, and the object is not one of: ball",
+  "promise": "at most 10% of the passes it accepts are wrong, counted over many programs",
+  "tried": [
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      23
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 424,
+    "old_wrong": 0.06797520071268082,
+    "expected_limit": 0.09398586687241789,
+    "new_cases": 368,
+    "new_wrong": 0.024456521739130436,
+    "new_limit": 0.04228862225974774
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "time_left",
+      "min",
+      23
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 518,
+    "old_wrong": 0.07433423399925232,
+    "expected_limit": 0.09827842534952218,
+    "new_cases": 457,
+    "new_wrong": 0.030634573304157548,
+    "new_limit": 0.04747787551607389
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "time_left",
+      "min",
+      23
+     ],
+     [
+      "kind",
+      "not",
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    "old_cases": 446,
+    "old_wrong": 0.07323041558265686,
+    "expected_limit": 0.09918549496348833,
+    "new_cases": 389,
+    "new_wrong": 0.033419023136246784,
+    "new_limit": 0.05260826456714476
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      17
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 554,
+    "old_wrong": 0.0777721181511879,
+    "expected_limit": 0.10120886922760851,
+    "new_cases": 503,
+    "new_wrong": 0.033797216699801194,
+    "new_limit": 0.05026504782057548
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "wall",
+      "max",
+      0
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4,
+       6
+      ]
+     ]
+    ],
+    "old_cases": 598,
+    "old_wrong": 0.08047246932983398,
+    "expected_limit": 0.10320584260697094,
+    "new_cases": 550,
+    "new_wrong": 0.04363636363636364,
+    "new_limit": 0.06082154034897839
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "wall",
+      "max",
+      0
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 689,
+    "old_wrong": 0.08252113312482834,
+    "expected_limit": 0.10371463016978257,
+    "new_cases": 642,
+    "new_wrong": 0.04361370716510903,
+    "new_limit": 0.05930959070382134
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "time_left",
+      "min",
+      17
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 707,
+    "old_wrong": 0.08708667010068893,
+    "expected_limit": 0.10841196441840953,
+    "new_cases": 625,
+    "new_wrong": 0.048,
+    "new_limit": 0.06454482120939538
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      8
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 752,
+    "old_wrong": 0.09079498052597046,
+    "expected_limit": 0.11173270595138973,
+    "new_cases": 670,
+    "new_wrong": 0.04776119402985075,
+    "new_limit": 0.06362401044078074
+   },
+   {
+    "rule": [
+     [
+      "share",
+      "min",
+      10
+     ],
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 739,
+    "old_wrong": 0.09074785560369492,
+    "expected_limit": 0.11188495925838929,
+    "new_cases": 669,
+    "new_wrong": 0.059790732436472344,
+    "new_limit": 0.0771236657728114
+   },
+   {
+    "rule": [
+     [
+      "share",
+      "min",
+      9
+     ],
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 774,
+    "old_wrong": 0.09225063771009445,
+    "expected_limit": 0.11298269136396516,
+    "new_cases": 708,
+    "new_wrong": 0.05790960451977401,
+    "new_limit": 0.07448504234700074
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      5
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 779,
+    "old_wrong": 0.09262210130691528,
+    "expected_limit": 0.11331233412914421,
+    "new_cases": 706,
+    "new_wrong": 0.056657223796033995,
+    "new_limit": 0.0731172202996632
+   },
+   {
+    "rule": [
+     [
+      "share",
+      "min",
+      8
+     ],
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 788,
+    "old_wrong": 0.09353969991207123,
+    "expected_limit": 0.11417695871837759,
+    "new_cases": 716,
+    "new_wrong": 0.06005586592178771,
+    "new_limit": 0.07676362668057467
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ],
+     [
+      "slack",
+      "min",
+      5
+     ]
+    ],
+    "old_cases": 793,
+    "old_wrong": 0.09420853108167648,
+    "expected_limit": 0.1148301781993334,
+    "new_cases": 719,
+    "new_wrong": 0.059805285118219746,
+    "new_limit": 0.07644618029325823
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 794,
+    "old_wrong": 0.09423095732927322,
+    "expected_limit": 0.11484014471946684,
+    "new_cases": 719,
+    "new_wrong": 0.059805285118219746,
+    "new_limit": 0.07644618029325823
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "time_left",
+      "min",
+      12
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 882,
+    "old_wrong": 0.09636858105659485,
+    "expected_limit": 0.11598797259633357,
+    "new_cases": 772,
+    "new_wrong": 0.05829015544041451,
+    "new_limit": 0.07544877672151715
+   },
+   {
+    "rule": [
+     [
+      "share",
+      "min",
+      11
+     ],
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 805,
+    "old_wrong": 0.09577634930610657,
+    "expected_limit": 0.11635788497038117,
+    "new_cases": 739,
+    "new_wrong": 0.06224627875507442,
+    "new_limit": 0.07889186153567539
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "wall",
+      "max",
+      0
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 938,
+    "old_wrong": 0.0989256426692009,
+    "expected_limit": 0.11808762177430057,
+    "new_cases": 857,
+    "new_wrong": 0.06884480746791131,
+    "new_limit": 0.084791221959115
+   }
+  ],
+  "wrong_among_all_new_passes": 0.23213230950974606
+ },
+ "2": {
+  "rule": [
+   [
+    "miss",
+    "max",
+    20
+   ],
+   [
+    "wall",
+    "max",
+    0
+   ],
+   [
+    "kind",
+    "not",
+    [
+     4
+    ]
+   ]
+  ],
+  "in_words": "trust a pass if the middle one of the 12 imagined runs (the median) ends at most 20 mm from the goal, and there is no wall, and the object is not one of: ball",
+  "promise": "at most 10% of the passes it accepts are wrong, counted over many programs",
+  "tried": [
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      23
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 424,
+    "old_wrong": 0.06235907971858978,
+    "expected_limit": 0.0878697659324539,
+    "new_cases": 357,
+    "new_wrong": 0.028011204481792718,
+    "new_limit": 0.04704997546514655
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "time_left",
+      "min",
+      23
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 525,
+    "old_wrong": 0.06868761777877808,
+    "expected_limit": 0.09202998356804937,
+    "new_cases": 450,
+    "new_wrong": 0.024444444444444446,
+    "new_limit": 0.04013703792646059
+   },
+   {
+    "rule": [
+     [
+      "share",
+      "min",
+      11
+     ],
+     [
+      "time_left",
+      "min",
+      23
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 439,
+    "old_wrong": 0.06667603552341461,
+    "expected_limit": 0.09228951988971079,
+    "new_cases": 375,
+    "new_wrong": 0.037333333333333336,
+    "new_limit": 0.057749253921329964
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      17
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 550,
+    "old_wrong": 0.07117405533790588,
+    "expected_limit": 0.09420511052337897,
+    "new_cases": 473,
+    "new_wrong": 0.035940803382663845,
+    "new_limit": 0.05342408328594608
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      25
+     ],
+     [
+      "time_left",
+      "min",
+      23
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 608,
+    "old_wrong": 0.07754936814308167,
+    "expected_limit": 0.10001633996221398,
+    "new_cases": 497,
+    "new_wrong": 0.03219315895372234,
+    "new_limit": 0.048486623673546794
+   },
+   {
+    "rule": [
+     [
+      "share",
+      "min",
+      9
+     ],
+     [
+      "time_left",
+      "min",
+      23
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 592,
+    "old_wrong": 0.07726990431547165,
+    "expected_limit": 0.1000482266134768,
+    "new_cases": 492,
+    "new_wrong": 0.042682926829268296,
+    "new_limit": 0.060884949708035145
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "time_left",
+      "min",
+      17
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 703,
+    "old_wrong": 0.08019992709159851,
+    "expected_limit": 0.10116747342694359,
+    "new_cases": 609,
+    "new_wrong": 0.042692939244663386,
+    "new_limit": 0.05874675714887057
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      12
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 668,
+    "old_wrong": 0.07967177778482437,
+    "expected_limit": 0.10119543766732778,
+    "new_cases": 560,
+    "new_wrong": 0.04107142857142857,
+    "new_limit": 0.05768821447016481
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ],
+     [
+      "distance",
+      "max",
+      0.25
+     ]
+    ],
+    "old_cases": 624,
+    "old_wrong": 0.0792200043797493,
+    "expected_limit": 0.10153865713655712,
+    "new_cases": 527,
+    "new_wrong": 0.04743833017077799,
+    "new_limit": 0.06562800945972191
+   },
+   {
+    "rule": [
+     [
+      "share",
+      "min",
+      11
+     ],
+     [
+      "time_left",
+      "min",
+      12
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 718,
+    "old_wrong": 0.08525930345058441,
+    "expected_limit": 0.10647200738475976,
+    "new_cases": 619,
+    "new_wrong": 0.06623586429725363,
+    "new_limit": 0.08508616694624187
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      8
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 741,
+    "old_wrong": 0.085879385471344,
+    "expected_limit": 0.10678014395916718,
+    "new_cases": 629,
+    "new_wrong": 0.05246422893481717,
+    "new_limit": 0.06952665876630815
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      5
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 772,
+    "old_wrong": 0.08976230770349503,
+    "expected_limit": 0.11054193183246924,
+    "new_cases": 664,
+    "new_wrong": 0.060240963855421686,
+    "new_limit": 0.07769899820629037
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "time_left",
+      "min",
+      12
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 874,
+    "old_wrong": 0.0913027971982956,
+    "expected_limit": 0.11083193303389095,
+    "new_cases": 742,
+    "new_wrong": 0.05660377358490566,
+    "new_limit": 0.07259993139837903
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "time_left",
+      "min",
+      12
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4,
+       6
+      ]
+     ]
+    ],
+    "old_cases": 775,
+    "old_wrong": 0.09124462306499481,
+    "expected_limit": 0.11211039038320353,
+    "new_cases": 649,
+    "new_wrong": 0.05701078582434515,
+    "new_limit": 0.07432091892407833
+   },
+   {
+    "rule": [
+     [
+      "share",
+      "min",
+      10
+     ],
+     [
+      "time_left",
+      "min",
+      12
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 887,
+    "old_wrong": 0.0953986793756485,
+    "expected_limit": 0.11510152478871365,
+    "new_cases": 774,
+    "new_wrong": 0.07493540051679587,
+    "new_limit": 0.09275291307886732
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "wall",
+      "max",
+      0
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 936,
+    "old_wrong": 0.09763386845588684,
+    "expected_limit": 0.11693614901375009,
+    "new_cases": 834,
+    "new_wrong": 0.07793764988009592,
+    "new_limit": 0.09681713730510018
+   },
+   {
+    "rule": [
+     [
+      "share",
+      "min",
+      10
+     ],
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 918,
+    "old_wrong": 0.0975104421377182,
+    "expected_limit": 0.1170096328866873,
+    "new_cases": 823,
+    "new_wrong": 0.08383961117861483,
+    "new_limit": 0.10147159149455384
+   }
+  ],
+  "wrong_among_all_new_passes": 0.22639225181598066
+ },
+ "3": {
+  "rule": [
+   [
+    "miss",
+    "max",
+    20
+   ],
+   [
+    "wall",
+    "max",
+    0
+   ],
+   [
+    "kind",
+    "not",
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "in_words": "trust a pass if the middle one of the 12 imagined runs (the median) ends at most 20 mm from the goal, and there is no wall, and the object is not one of: tee, ball",
+  "promise": "at most 10% of the passes it accepts are wrong, counted over many programs",
+  "tried": [
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "wall",
+      "max",
+      0
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 655,
+    "old_wrong": 0.08085804432630539,
+    "expected_limit": 0.10278668863574852,
+    "new_cases": 598,
+    "new_wrong": 0.04013377926421405,
+    "new_limit": 0.055980053319330994
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "wall",
+      "max",
+      0
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4,
+       6
+      ]
+     ]
+    ],
+    "old_cases": 568,
+    "old_wrong": 0.0792117491364479,
+    "expected_limit": 0.10279703863775778,
+    "new_cases": 520,
+    "new_wrong": 0.04230769230769231,
+    "new_limit": 0.059864052417264724
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ],
+     [
+      "distance",
+      "max",
+      0.2
+     ]
+    ],
+    "old_cases": 458,
+    "old_wrong": 0.0764693021774292,
+    "expected_limit": 0.1028005323789388,
+    "new_cases": 407,
+    "new_wrong": 0.044226044226044224,
+    "new_limit": 0.06487921976195898
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      17
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 510,
+    "old_wrong": 0.07883555442094803,
+    "expected_limit": 0.1038697768535982,
+    "new_cases": 466,
+    "new_wrong": 0.03862660944206009,
+    "new_limit": 0.05674280823715891
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4,
+       6
+      ]
+     ],
+     [
+      "distance",
+      "max",
+      0.2
+     ]
+    ],
+    "old_cases": 404,
+    "old_wrong": 0.07587727159261703,
+    "expected_limit": 0.1041131664685039,
+    "new_cases": 348,
+    "new_wrong": 0.05172413793103448,
+    "new_limit": 0.07573901025268069
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "time_left",
+      "min",
+      17
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 695,
+    "old_wrong": 0.09121445566415787,
+    "expected_limit": 0.11342230119162941,
+    "new_cases": 614,
+    "new_wrong": 0.043973941368078175,
+    "new_limit": 0.060134108869980135
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      8
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 719,
+    "old_wrong": 0.09227138012647629,
+    "expected_limit": 0.11415927644487357,
+    "new_cases": 627,
+    "new_wrong": 0.044657097288676235,
+    "new_limit": 0.060716508533199175
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "time_left",
+      "min",
+      5
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 745,
+    "old_wrong": 0.09377075731754303,
+    "expected_limit": 0.11536347970937921,
+    "new_cases": 657,
+    "new_wrong": 0.0532724505327245,
+    "new_limit": 0.07001306723902449
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      16
+     ],
+     [
+      "kind",
+      "not",
+      [
+       4
+      ]
+     ]
+    ],
+    "old_cases": 756,
+    "old_wrong": 0.09494739025831223,
+    "expected_limit": 0.11646761479419801,
+    "new_cases": 670,
+    "new_wrong": 0.05522388059701493,
+    "new_limit": 0.07201225561041713
+   },
+   {
+    "rule": [
+     [
+      "miss",
+      "max",
+      20
+     ],
+     [
+      "wall",
+      "max",
+      0
+     ],
+     [
+      "kind",
+      "not",
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    "old_cases": 777,
+    "old_wrong": 0.09929307550191879,
+    "expected_limit": 0.12085469536196955,
+    "new_cases": 699,
+    "new_wrong": 0.06437768240343347,
+    "new_limit": 0.08178251644152237
+   }
+  ],
+  "wrong_among_all_new_passes": 0.23189287888009735
+ },
+ "sums": {
+  "train.npz": "46e5552486db680a3316cf144272e22eeca7dcfaae26029f0d8359558d3f53bc",
+  "old.pkl": "8b6674721d5bbe1332e53654ac4709daebc12a4c1711818f67dabcee3c4c1cbf",
+  "write.pkl": "295175b06653b142af49608be5fb98c09ca5df4fd3794e1e8d142622ed5d9d0d",
+  "eye_s1.pt": "97b6043073cf9805ae80c922f521e6c271608a2975758fcc00fcade85dc54a23",
+  "roll_s1_0.pt": "1053559abda9479ae5ca1ddaf069b8d225ff185c3c3b714c19f33d1448c8b80a",
+  "roll_s1_1.pt": "b694428ff20f6d16260e8aa8723bf53965338d1116241902b579a88196ddaacd",
+  "roll_s1_2.pt": "5de26f4c2cae52517123c105b0da4f56ae6af57af5217a370f44b381c2014a0b",
+  "eye_s2.pt": "c76ed3adfb0068b106f1ccf736f8ff752bab49bf6571091a1b42413381a55510",
+  "roll_s2_0.pt": "0ef5223d66e537f839a454710dc2ffd214621ed5297c367b8da8881320458095",
+  "roll_s2_1.pt": "3c7ae43d50ebdb80ddfab2c3d8916a3c65baacfd210062052e84a5235084096d",
+  "roll_s2_2.pt": "e29214c6ef4e6835612d46f47c561e4c7b2aa4fd691e8702611551c035744125",
+  "eye_s3.pt": "d143aa69ebd7d66b6e16dbc0f3468efb5d3629c7eba56a00d6601a597da3c2c4",
+  "roll_s3_0.pt": "f36a951deef09b3146b2c23e80ab47996e2b4d6c9feccdd706141e7cda1856f9",
+  "roll_s3_1.pt": "890159056a659a7ac3427b423817328b1a27556413b0d84a91069cb09b4223ab",
+  "roll_s3_2.pt": "35c99edf5c4a29166a12da7cb6783797d68b0e61281d17e3e58624269c44b099"
+ }
+}
